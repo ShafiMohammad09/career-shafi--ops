@@ -1,0 +1,71 @@
+# Career-Ops Profile Configuration
+# Copy this file to config/profile.yml and fill in your details.
+# This is the single source of truth for your personal data across all modes.
+
+candidate:
+  full_name: "Shafi Mohammad"
+  email: "shafimohammad.me@gmail.com"
+  phone: "+91 7013345662"
+  location: "India"
+  linkedin: "linkedin.com/in/shafimohammad"
+  portfolio_url: ""
+  github: ""
+  twitter: ""
+
+target_roles:
+  # Your North Star roles — what you're optimizing for
+  primary:
+    - "Junior Software Developer"
+    - "Entry Level Software Engineer"
+    - "Software Engineer"
+    - "Frontend Developer"
+    - "Backend Developer"
+    - "Fullstack Developer"
+  # Archetypes help the evaluation system score fit
+  archetypes:
+    - name: "Fullstack Engineer"
+      level: "Junior/Entry Level"
+      fit: "primary"        # primary = dream role, secondary = good fit, adjacent = stretch
+    - name: "Backend Engineer"
+      level: "Junior/Entry Level"
+      fit: "primary"
+    - name: "Frontend Engineer"
+      level: "Junior/Entry Level"
+      fit: "primary"
+    - name: "Software Engineer"
+      level: "Junior/Entry Level"
+      fit: "primary"
+
+narrative:
+  # Your professional headline (1 line)
+  headline: "CSE’26 | Tech x Strategy x Execution"
+  # Your exit story — what makes you unique
+  exit_story: "Software Engineering Intern driven to ship scalable, human-centered technology."
+  # Your top 3-5 superpowers
+  superpowers:
+    - "Full-stack Web Development"
+    - "RESTful APIs and Backend Services"
+    - "Machine Learning and Data Analytics"
+  # Proof points — projects, articles, case studies with measurable impact
+  proof_points:
+    - name: "Qwak Up"
+      url: ""
+      hero_metric: "Built a mock interview platform matching peers for live 1-on-1 practice"
+    - name: "Btech Babai"
+      url: ""
+      hero_metric: "Created a fully open source academic resource platform"
+
+compensation:
+  target_range: "Market Rate"     # Your target total comp
+  currency: "INR"
+  minimum: "Negotiable"               # Walk-away number
+  location_flexibility: "Remote, On-site, Hybrid"
+
+location:
+  country: "India"
+  city: "India"
+  timezone: "IST"
+  visa_status: "No sponsorship needed"
+
+cv:
+  output_format: "html" # "html" (default) or "latex"
